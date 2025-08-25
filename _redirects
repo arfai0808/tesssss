@@ -1,0 +1,9 @@
+# Serve CMS/admin as SPA
+/admin/*   /admin/index.html  200
+
+# Serve JSON/content & media as static files (do NOT redirect to /index.html)
+/content/*  /content/:splat   200
+/media/*    /media/:splat     200
+
+# Default SPA fallback
+/*          /index.html       200
